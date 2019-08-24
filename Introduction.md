@@ -6,6 +6,6 @@ This is an open source project, and I hope after you try STIM out, you file bugs
 
 You are standing in the center of a busy park. There is a water fountain next to you with beautiful fish swimming idly around. You have three choices:
 
-If you are an IF Creator [ Read the Maker Tutorial ]().
-If you are a web developer, interested in how STIM works [ Check out the technical docs ]()
-If you want to help [file issues](https://github.com/triptych/stim/issues) , or [contribute](https://github.com/triptych/stim)  
+* If you are an IF Creator [ Read the Maker Tutorial ]().
+* If you are a web developer, interested in how STIM works [ Check out the technical docs ]()
+* If you want to help [file issues](https://github.com/triptych/stim/issues) , or [contribute](https://github.com/triptych/stim)  
