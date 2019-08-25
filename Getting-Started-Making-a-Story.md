@@ -2,9 +2,17 @@
 
 Before we make a simple IF story, let's get familiar with the STIM interface:
 
-
-
 <img src="images/explorer_l4CcRBVwHG.png" height="300px"/>
+
+The first row of buttons:
+* *New STIM* : start a new game. This will prompt you to name your game. This name will also be the name of the zip file that is created when you Export Game ( see below)
+* *Save STIM* : This will automatically save your game using the name you chose when you hit "New STIM" or if you changed it by selecting the (gear) icon. ( see below)
+* *Load STIM* : Choosing this will prompt you for a name. This name is the one you previously saved in the past. This game file is saved as a JSON string in your browser's localstorage. **Warning** if you delete your localstorage, it will erase all your saved games. You can easily import an exported zip file. ( see below )
+
+The second row of buttons:
+* *Import HTML* : click this and choose a zip file that has been previously created by STIM as an export. It will open the zip file, extract the JSON data, and load it in as a game. It uses the name of the zip file as the name of the game. Since importing and exporting HTML is very easy for STIM, you can use the exported zip as a sort of "save file" instead of depending on the localstorage in your browser. 
+* *Export HTML* : click this and STIM will generate a zip file as a exported game. It includes an index.html file, the json based version of your game data, and a runtime that will run your game. This zip file is ready to be imported into sites 
+
 
 
 
