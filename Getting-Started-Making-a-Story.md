@@ -19,3 +19,5 @@ The second row of buttons:
 The third row of buttons:
 * *Gear Icon* : Click this icon to see the Game Settings. Right now all this has is the Game Title. Change this to change the title of your game and the name the app will use to save your game in LocalStorage, or ZIP file name.
 * *Reorder Icon* : Click this to see a Reorder Blocks dialog. If you want to rearrange your choice and text blocks simply click on one of the rows to move it up or down one row.
+* *Info Icon* : Click this to find out more about this project. Brings you to the readme on GitHub.
+* *Reload Icon* : Click this if there's some reason you just want to start over from scratch. Simple way to reload the page. Note all unsaved work will be *lost*
