@@ -11,7 +11,7 @@ The first row of buttons:
 
 The second row of buttons:
 * *Import HTML* : click this and choose a zip file that has been previously created by STIM as an export. It will open the zip file, extract the JSON data, and load it in as a game. It uses the name of the zip file as the name of the game. Since importing and exporting HTML is very easy for STIM, you can use the exported zip as a sort of "save file" instead of depending on the localstorage in your browser. 
-* *Export HTML* : click this and STIM will generate a zip file as a exported game. It includes an index.html file, the json based version of your game data, and a runtime that will run your game. This zip file is ready to be imported into sites 
+* *Export HTML* : click this and STIM will generate a zip file as a exported game. It includes an index.html file, the json based version of your game data, and a runtime that will run your game. This zip file is ready to be imported into sites such as [itch.io](https://itch.io)
 
 
 
