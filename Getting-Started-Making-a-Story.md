@@ -20,4 +20,15 @@ Before we make a simple IF story, let's get familiar with the STIM interface:
 * *Info Icon* : Click this to find out more about this project. Brings you to the readme on GitHub.
 * *Reload Icon* : Click this if there's some reason you just want to start over from scratch. Simple way to reload the page. Note all unsaved work will be *lost*
 
+## Parts
+
+Under all the buttons we see a region labeled "Parts" These are your building blocks for making your Interactive Fiction work. Everything in STIM is read from the TOP down. So when you organize your blocks, realize that text blocks above will show up before text blocks below. Also, when the engine hits a "Choice" block, it will stop rendering and display the choices. Clicking a choice will resume the flow of rendering text blocks from the bloc that matches the Label in the Choice block. 
+
+* *Text Block* : This brings up a dialog with two fields. The first is a Label. This label is invisible to the game but defines how that block will be referenced inside the game. Any Link that uses that Label will render that block's text below it.
+* *Choice Block*  : This brings up a dialog that displays all the "choices" you want the player to make. The text is what will display in the game. The link is the Label for a text block to render below this choice.
+  * Plus: add a new Choice row.
+  * Minus: click a checkbox next to a choice and press this to delete the row.
+  * Up/Down: ( not yet implemented )
+
+
 
