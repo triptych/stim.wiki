@@ -1,5 +1,8 @@
 # Getting Started
 
+Let's fire up STIM and make a simple game.
+
+## Review the UI
 Before we make a simple IF story, let's get familiar with the STIM interface:
 
 <img src="images/explorer_l4CcRBVwHG.png" height="300px"/>
@@ -12,3 +15,7 @@ The first row of buttons:
 The second row of buttons:
 * *Import HTML* : click this and choose a zip file that has been previously created by STIM as an export. It will open the zip file, extract the JSON data, and load it in as a game. It uses the name of the zip file as the name of the game. Since importing and exporting HTML is very easy for STIM, you can use the exported zip as a sort of "save file" instead of depending on the localstorage in your browser. 
 * *Export HTML* : click this and STIM will generate a zip file as a exported game. It includes an index.html file, the JSON based version of your game data, and a runtime that will run your game. This zip file is ready to be imported into sites such as [itch.io](https://itch.io). This is also the "default format" for STIM games. You can re-import this game at any time and use it to send a copy of your game to someone else to use. NOTE you need to play the game via a server. It may not work if you just open the `index.html` file from your browser. If you have Python, you can start a server with [one line of code](https://www.garyrobinson.net/2004/03/one_line_python.html)
+
+The third row of buttons:
+* *Gear Icon* : Click this icon to see the Game Settings. Right now all this has is the Game Title. Change this to change the title of your game and the name the app will use to save your game in LocalStorage, or ZIP file name.
+* *Reorder Icon* : Click this to see a Reorder Blocks dialog. If you want to rearrange your choice and text blocks simply click on one of the rows to move it up or down one row.
