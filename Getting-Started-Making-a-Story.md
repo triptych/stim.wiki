@@ -1,8 +1,6 @@
-# Getting Started
-
 Let's fire up STIM and make a simple game.
 
-## Review the UI
+# Review the UI
 Before we make a simple IF story, let's get familiar with the STIM interface:
 
 <img src="images/explorer_l4CcRBVwHG.png" height="300px"/>
