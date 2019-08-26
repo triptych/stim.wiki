@@ -1,3 +1,3 @@
 Welcome to the STIM wiki!
 
-Today is the first day for STIM's documentation and tutorials. I hope to spend a lot of time here getting content for you to learn how to use STIM!
+Look to the right for links to STIM documentation such as [Getting Started](https://github.com/triptych/stim/wiki/Getting-Started-Making-a-Story)
